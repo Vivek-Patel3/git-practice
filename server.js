@@ -1,6 +1,6 @@
 const http = require("http");
 
-const APP_NAME = "Task API";
+const APP_NAME = "Git Practice Server";
 const PORT = 3000;
 
 const tasks = [
