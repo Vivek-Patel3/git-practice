@@ -11,6 +11,7 @@ function handle(req, res) {
   let body;
   if (req.url === "/") body = { message: APP_NAME };
   else if (req.url === "/tasks") body = tasks;
+  else if (req.url === "/health") body = { status: "ok" };
   else {
     res.statusCode = 404;
     body = { error: "Not found" };
