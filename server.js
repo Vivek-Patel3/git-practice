@@ -20,4 +20,4 @@ function handle(req, res) {
     body = { error: "Not found" };
   }
 
-  http.createServer(handle).listen(PORT, () => console.log(`${APP_NAME} on ${PORT}`));
+  http.createServer(handle).listen(PORT, () => console.log(`${APP_NAME} on ${PORT}`))};
