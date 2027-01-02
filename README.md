@@ -3,3 +3,4 @@
 ## Routes
 - GET /
 - GET /tasks
+- GET /tasks/count
